@@ -1,2 +1,2 @@
-# executable
+# executables
 executable files directory
